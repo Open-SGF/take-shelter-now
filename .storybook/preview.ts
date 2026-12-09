@@ -23,7 +23,7 @@ const preview: Preview = {
 			const worker = setupWorker(...initialHandlers);
 			await worker.start({
 				quiet: true,
-				onUnhandledRequest: 'bypass',
+				onUnhandledFrame: 'bypass',
 				serviceWorker: {
 					url: '/mockServiceWorker.js',
 				},

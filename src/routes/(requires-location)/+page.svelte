@@ -30,8 +30,7 @@
 		const existingSearch = url.searchParams.toString();
 
 		if (newSearch !== existingSearch) {
-			const destination = resolve('/(requires-location)');
-			goto(newSearch ? `${destination}?${newSearch}` : destination, {
+			goto(resolve(newSearch ? `/(requires-location)?${newSearch}` : '/(requires-location)'), {
 				replace: true,
 				reset: false,
 				shallow: true,
