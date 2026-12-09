@@ -85,19 +85,23 @@
 							{#if distanceLabel}
 								<span
 									class="text-muted-foreground text-xs font-semibold"
-									data-testid="shelter-list-item-distance">{distanceLabel}</span
+									data-testid="shelter-list-item-distance"
 								>
+									{distanceLabel}
+								</span>
 							{/if}
 						</Item.Actions>
 					</div>
 
-					<Item.Title class="text-sm leading-tight font-bold" data-testid="shelter-list-item-name"
-						>{shelter.name}</Item.Title
-					>
+					<Item.Title class="text-sm leading-tight font-bold" data-testid="shelter-list-item-name">
+						{shelter.name}
+					</Item.Title>
 					<Item.Description
 						class="text-text-tertiary line-clamp-1 text-xs"
-						data-testid="shelter-list-item-address">{address}</Item.Description
+						data-testid="shelter-list-item-address"
 					>
+						{address}
+					</Item.Description>
 
 					{#if amenities.length > 0}
 						<div class="flex flex-wrap gap-2" data-testid="shelter-list-item-amenities">
@@ -138,19 +142,23 @@
 							{#if distanceLabel}
 								<span
 									class="text-muted-foreground text-xs font-semibold"
-									data-testid="shelter-list-item-distance">{distanceLabel}</span
+									data-testid="shelter-list-item-distance"
 								>
+									{distanceLabel}
+								</span>
 							{/if}
 						</Item.Actions>
 					</div>
 
-					<Item.Title class="text-sm leading-tight font-bold" data-testid="shelter-list-item-name"
-						>{shelter.name}</Item.Title
-					>
+					<Item.Title class="text-sm leading-tight font-bold" data-testid="shelter-list-item-name">
+						{shelter.name}
+					</Item.Title>
 					<Item.Description
 						class="text-text-tertiary line-clamp-1 text-xs"
-						data-testid="shelter-list-item-address">{address}</Item.Description
+						data-testid="shelter-list-item-address"
 					>
+						{address}
+					</Item.Description>
 
 					{#if amenities.length > 0}
 						<div class="flex flex-wrap gap-2" data-testid="shelter-list-item-amenities">

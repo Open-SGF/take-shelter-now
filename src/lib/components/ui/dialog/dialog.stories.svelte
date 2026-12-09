@@ -78,9 +78,9 @@
 					</div>
 					<div class="flex justify-end gap-2">
 						<button class="rounded px-4 py-2 text-sm">Cancel</button>
-						<button class="bg-primary text-primary-foreground rounded px-4 py-2 text-sm"
-							>Save</button
-						>
+						<button class="bg-primary text-primary-foreground rounded px-4 py-2 text-sm">
+							Save
+						</button>
 					</div>
 				</div>
 			</DialogContent>

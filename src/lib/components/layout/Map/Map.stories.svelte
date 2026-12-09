@@ -178,8 +178,9 @@
 				Clear current location
 			</button>
 			<div class="w-full text-xs text-slate-700">
-				Viewport events: <span data-testid="viewport-event-count">{recenterViewportEventCount}</span
-				>
+				Viewport events: <span data-testid="viewport-event-count">
+					{recenterViewportEventCount}
+				</span>
 			</div>
 			<div class="w-full text-xs text-slate-700">
 				Last viewport mode: <span data-testid="viewport-last-mode">{recenterViewportLastMode}</span>
@@ -239,8 +240,9 @@
 				Clear current location
 			</button>
 			<div class="w-full text-xs text-slate-700">
-				Viewport events: <span data-testid="viewport-event-count">{locationViewportEventCount}</span
-				>
+				Viewport events: <span data-testid="viewport-event-count">
+					{locationViewportEventCount}
+				</span>
 			</div>
 			<div class="w-full text-xs text-slate-700">
 				Last viewport mode: <span data-testid="viewport-last-mode">{locationViewportLastMode}</span>
@@ -300,13 +302,14 @@
 				Deselect all
 			</button>
 			<div class="w-full text-xs text-slate-700">
-				Viewport events: <span data-testid="viewport-event-count"
-					>{selectionViewportEventCount}</span
-				>
+				Viewport events: <span data-testid="viewport-event-count">
+					{selectionViewportEventCount}
+				</span>
 			</div>
 			<div class="w-full text-xs text-slate-700">
-				Last viewport mode: <span data-testid="viewport-last-mode">{selectionViewportLastMode}</span
-				>
+				Last viewport mode: <span data-testid="viewport-last-mode">
+					{selectionViewportLastMode}
+				</span>
 			</div>
 		</div>
 

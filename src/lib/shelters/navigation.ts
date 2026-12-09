@@ -15,7 +15,6 @@ export const navigateToShelterList = () => {
 	const returnFilters = session.get<ShelterFilters>(RETURN_FILTERS_KEY);
 	session.remove(RETURN_FILTERS_KEY);
 
-	const destination = resolve('/(requires-location)');
 	const search = returnFilters ? filtersToSearchParams(returnFilters).toString() : '';
-	goto(search ? `${destination}?${search}` : destination);
+	goto(resolve(search ? `/(requires-location)?${search}` : '/(requires-location)'));
 };
